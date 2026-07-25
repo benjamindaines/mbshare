@@ -15,7 +15,7 @@ final class Prefs {
     static final String KEY_EXPIRATION = "expiration";
     static final String KEY_PRIVACY = "privacy";
 
-    static final String DEFAULT_BASE = "https://p.dgsd.ph";
+    static final String DEFAULT_BASE = "<YOUR PUBLIC URL HERE, NO TRAILING SLASH>";
     static final String DEFAULT_EXPIRATION = "1week";
     static final String DEFAULT_PRIVACY = "public";
 
